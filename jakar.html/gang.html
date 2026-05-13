@@ -1,0 +1,1031 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+<title>DAKAR IMMO | Agence Immobilière à Dakar</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+html{
+  scroll-behavior:smooth;
+}
+body{
+    font-family:'Roboto', Arial, sans-serif;
+     background:#F8FAFC;
+       color:#111827;
+      line-height:1.6;
+  }
+img{
+    width:100%;
+    display:block;
+}
+a{
+    text-decoration:none;
+}
+ul{
+    list-style:none;
+}
+:root{
+    --primary:#1E3A8A;
+    --secondary:#0F172A;
+      --accent:#F59E0B;
+       --light:#F8FAFC;
+    --white:#FFFFFF;
+              --text:#111827;
+    --text-secondary:#64748B;
+}
+
+.container{
+    width:90%;
+    max-width:1200px;
+    margin:auto;
+}
+
+
+
+.header{
+    background:var(--white);
+    position:sticky;
+    top:0;
+    z-index:1000;
+    box-shadow:0 2px 10px rgba(0,0,0,0.08);
+}
+
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 0;
+}
+
+.logo{
+    font-family:'Montserrat', sans-serif;
+    font-size:1.8rem;
+    font-weight:700;
+    color:var(--primary);
+}
+
+.nav-links{
+    display:flex;
+    gap:25px;
+}
+
+.nav-links a{
+    color:var(--text);
+    font-weight:500;
+    transition:0.3s;
+}
+
+.nav-links a:hover{
+    color:var(--primary);
+}
+
+
+
+.hero{
+    min-height:100vh;
+    background:
+    linear-gradient(rgba(15,23,42,0.65), rgba(15,23,42,0.65)),
+    url('https://images.unsplash.com/photo-1560518883-ce09059eeffa?q=80&w=1400&auto=format&fit=crop') center/cover;
+    display:flex;
+      align-items:center;
+    justify-content:center;
+          text-align:center;
+    padding:40px 20px;
+}
+
+.hero-content{
+    max-width:850px;
+    color:white;
+}
+
+.hero h1{
+    font-family:'Montserrat', sans-serif;
+    font-size:3rem;
+    margin-bottom:25px;
+    line-height:1.2;
+}
+
+.hero p{
+    font-size:1.1rem;
+    margin-bottom:35px;
+    color:#E2E8F0;
+}
+
+  .buttons{
+    display:flex;
+    justify-content:center;
+     gap:15px;
+      flex-wrap:wrap;
+}
+  .btn{
+    display:inline-block;
+    padding:15px 28px;
+    border-radius:10px;
+    font-weight:600;
+    transition:0.3s;
+}
+.btn-primary{
+    background:var(--primary);
+    color:white;
+}
+.btn-primary:hover{
+    background:#173075;
+    transform:translateY(-2px);
+}
+.btn-secondary{
+    background:var(--accent);
+    color:white;
+}
+.btn-secondary:hover{
+    opacity:0.9;
+    transform:translateY(-2px);
+}
+.section{
+    padding:90px 0;
+}
+.section-title{
+    text-align:center;
+    margin-bottom:60px;
+}
+.section-title h2{
+    font-family:'Montserrat', sans-serif;
+    color:var(--primary);
+    font-size:2.2rem;
+    margin-bottom:15px;
+}
+.section-title p{
+    color:var(--text-secondary);
+    max-width:700px;
+    margin:auto;
+}
+
+.about-intro{
+    display:grid;
+    gap:40px;
+    align-items:center;
+}
+.about-text h3{
+    font-size:2rem;
+    margin-bottom:20px;
+    color:var(--primary);
+    font-family:'Montserrat', sans-serif;
+}
+.about-text p{
+    margin-bottom:20px;
+    color:var(--text-secondary);
+}
+
+.about-image img{
+    border-radius:20px;
+}
+
+
+.cards-grid{
+    display:grid;
+    gap:30px;
+}
+
+.card{
+    background:var(--white);
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-8px);
+}
+
+.card img{
+    height:240px;
+    object-fit:cover;
+}
+
+.card-content{
+    padding:25px;
+}
+
+.badge{
+    display:inline-block;
+    background:var(--accent);
+    color:white;
+    padding:7px 14px;
+    border-radius:30px;
+    font-size:0.8rem;
+    margin-bottom:15px;
+}
+
+.card h3{
+    color:var(--primary);
+    margin-bottom:12px;
+    font-size:1.3rem;
+}
+
+.card p{
+    color:var(--text-secondary);
+    margin-bottom:15px;
+}
+
+.property-info{
+    display:flex;
+    justify-content:space-between;
+    margin-bottom:15px;
+    font-size:0.95rem;
+    color:var(--secondary);
+}
+
+.price{
+    color:var(--accent);
+    font-size:1.5rem;
+    font-weight:700;
+    margin-bottom:20px;
+}
+
+
+
+.stats{
+    background:var(--primary);
+    color:white;
+}
+
+.stats-grid{
+    display:grid;
+    gap:30px;
+    text-align:center;
+}
+
+.stat{
+    padding:30px;
+}
+
+.stat h3{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+
+
+.services-grid{
+    display:grid;
+    gap:30px;
+}
+
+.service-card{
+    background:var(--white);
+    padding:40px 30px;
+    border-radius:18px;
+    text-align:center;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+    transition:0.3s;
+}
+
+.service-card:hover{
+    transform:translateY(-6px);
+}
+
+.service-icon{
+    font-size:3rem;
+    margin-bottom:20px;
+}
+
+.service-card h3{
+    color:var(--primary);
+    margin-bottom:15px;
+}
+
+
+
+.about-grid{
+    display:grid;
+    gap:40px;
+}
+
+.about-box{
+    background:white;
+    padding:35px;
+    border-radius:18px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.about-box h3{
+    color:var(--primary);
+    margin-bottom:15px;
+}
+ .contact-grid{
+     display:grid;
+      gap:40px;
+}
+.contact-form{
+    background:white;
+    padding:40px;
+    border-radius:18px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.08);
+}
+
+.form-group{
+    margin-bottom:20px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea{
+    width:100%;
+    padding:15px;
+    border:1px solid #CBD5E1;
+    border-radius:10px;
+    font-size:1rem;
+}
+
+.contact-form textarea{
+    resize:none;
+}
+
+.contact-info{
+    background:var(--primary);
+    color:white;
+    padding:40px;
+    border-radius:18px;
+ }
+.contact-info h3{
+    margin-bottom:25px;
+    font-size:1.8rem;
+   }
+
+.contact-info p{
+    margin-bottom:18px;
+}
+.footer{
+    background:var(--secondary);
+    color:white;
+    padding-top:70px;
+}
+
+.footer-grid{
+    display:grid;
+    gap:40px;
+}
+.footer h3,
+.footer h4{
+    margin-bottom:20px;
+}
+
+.footer p,
+.footer a{
+    color:#CBD5E1;
+}
+.footer ul li{
+    margin-bottom:12px;
+}
+
+.footer-bottom{
+    text-align:center;
+    padding:25px;
+    margin-top:50px;
+    border-top:1px solid rgba(255,255,255,0.1);
+}
+
+@media(min-width:768px){
+
+    .cards-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+    .services-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+    .stats-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+    .contact-grid{
+         grid-template-columns:2fr 1fr;
+     }
+    .about-intro{
+          grid-template-columns:1fr 1fr;
+    }
+
+    .about-grid{
+        grid-template-columns:repeat(2,1fr);
+    }
+    .footer-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+}
+@media(min-width:1024px){
+
+    .cards-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+    .services-grid{
+        grid-template-columns:repeat(3,1fr);
+    }
+
+    .stats-grid{
+        grid-template-columns:repeat(4,1fr);
+    }
+
+    .hero h1{
+        font-size:4.5rem;
+    }
+
+}
+
+@media(max-width:768px){
+
+    .navbar{
+        flex-direction:column;
+        gap:20px;
+    }
+
+    .nav-links{
+        flex-wrap:wrap;
+        justify-content:center;
+    }
+
+    .hero h1{
+        font-size:2.4rem;
+    }
+
+}
+</style>
+</head>
+<body>
+<header class="header">
+
+    <div class="container navbar">
+
+        <a href="#" class="logo">DAKAR IMMO</a>
+
+        <ul class="nav-links">
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#biens">Biens</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#about">À propos</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </div>
+
+</header>
+
+
+<section class="hero" id="accueil">
+
+    <div class="hero-content">
+
+        <h1>Trouvez votre logement idéal à Dakar</h1>
+
+        <p>
+            DAKAR IMMO vous accompagne dans l'achat,
+            la vente et la location de biens immobiliers
+            avec professionnalisme et transparence.
+        </p>
+
+        <div class="buttons">
+            <a href="#biens" class="btn btn-primary">Voir les biens</a>
+            <a href="#contact" class="btn btn-secondary">Contacter l'agence</a>
+        </div>
+
+    </div>
+</section>
+<section class="section">
+
+    <div class="container about-intro">
+
+        <div class="about-text">
+
+            <h3>Votre agence immobilière de confiance à Dakar</h3>
+
+            <p>
+                Depuis plus de 10 ans, DAKAR IMMO accompagne particuliers, familles et investisseurs dans leurs projets
+                immobiliers au Sénégal.
+            </p>
+
+            <p>
+                Notre expertise locale, notre réseau professionnel et notre transparence font de nous un partenaire fiablepour tous vos besoins immobiliers.
+            </p>
+
+            <a href="#contact" class="btn btn-primary">
+                Nous contacter
+            </a>
+
+        </div>
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?q=80&w=1200&auto=format&fit=crop" alt="Agence immobilière Dakar">
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section" id="biens">
+
+    <div class="container">
+
+        <div class="section-title">
+            <h2>Nos biens immobilie
+              ères</h2>
+
+            <p>
+
+                Découvrez notre sélection de bien modernes
+                et adaptés à tousles budgets.
+            </p>
+        </div>
+
+        <div class="cards-grid">
+
+
+            <article class="card">
+
+                <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200&auto=format&fit=crop" alt="Appartement Dakar Plateau">
+
+                <div class="card-content">
+
+                    <span class="badge">Appartement</span>
+
+                    <h3>Appartement à Dakar Plateau</h3>
+
+                    <p>
+                        Appartement moderne de 3 pièces situé au cœur du Plateau.
+                    </p>
+
+                    <div class="property-info">
+                        <span>120 m²</span>
+                        <span>3 pièces</span>
+                    </div>
+
+                    <div class="price">145 000 000 FCFA</div>
+
+                    <a href="#contact" class="btn btn-primary">
+                        Voir détails
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <article class="card">
+
+                <img src="https://images.unsplash.com/photo-1613977257363-707ba9348227?q=80&w=1200&auto=format&fit=crop" alt="Villa aux Almadies">
+
+                <div class="card-content">
+
+                    <span class="badge">Villa</span>
+
+                    <h3>Villa aux Almadies</h3>
+
+                    <p>
+                        Villa spacieuse avec jardin, terrasse et piscine privée.
+                    </p>
+
+                    <div class="property-info">
+                        <span>350 m²</span>
+                        <span>6 pièces</span>
+                    </div>
+
+                    <div class="price">420 000 000 FCFA</div>
+
+                    <a href="#contact" class="btn btn-primary">
+                        Voir détails
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- CARD 3 -->
+
+            <article class="card">
+
+                <img src="https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?q=80&w=1200&auto=format&fit=crop" alt="Studio Sacré-Cœur">
+
+                <div class="card-content">
+
+                    <span class="badge">Studio</span>
+
+                    <h3>Studio à Sacré-Cœur</h3>
+
+                    <p>
+                        Studio moderne entièrement équipé dans un quartier calme.
+                    </p>
+
+                    <div class="property-info">
+                        <span>45 m²</span>
+                        <span>1 pièce</span>
+                    </div>
+
+                    <div class="price">45 000 000 FCFA</div>
+
+                    <a href="#contact" class="btn btn-primary">
+                        Voir détails
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- CARD 4 -->
+
+            <article class="card">
+
+                <img src="images(3).jpeg" alt="Terrain Diamniadio">
+
+                <div class="card-content">
+
+                    <span class="badge">Terrain</span>
+
+                    <h3>Terrain à Diamniadio</h3>
+
+                    <p>
+                        Terrain viabilisé idéal pour investissement immobilier.
+                    </p>
+
+                    <div class="property-info">
+                        <span>500 m²</span>
+                        <span>Constructible</span>
+                    </div>
+
+                    <div class="price">32 000 000 FCFA</div>
+
+                    <a href="#contact" class="btn btn-primary">
+                        Voir détails
+                    </a>
+
+                </div>
+
+            </article>
+
+
+            <article class="card">
+
+                <img src="jakar.html/images (2).jpeg" alt="Appartement Liberté 6">
+
+                <div class="card-content">
+
+                    <span class="badge">Appartement</span>
+
+                    <h3>Appartement à Liberté 6</h3>
+
+                    <p>
+                        Appartement lumineux de 2 pièces proche des commerces.
+                    </p>
+
+                    <div class="property-info">
+                        <span>80 m²</span>
+                        <span>2 pièces</span>
+                    </div>
+
+                    <div class="price">68 000 000 FCFA</div>
+
+                    <a href="#contact" class="btn btn-primary">
+                        Voir détails
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- CARD 6 -->
+
+            <article class="card">
+
+                <img src="https://images.unsplash.com/photo-1448630360428-65456885c650?q=80&w=1200&auto=format&fit=crop" alt="Maison Guédiawaye">
+
+                <div class="card-content">
+
+                    <span class="badge">Maison</span>
+
+                    <h3>Maison à Guédiawaye</h3>
+
+                    <p>
+                        Maison familiale avec cour intérieure sécurisée.
+                    </p>
+
+                    <div class="property-info">
+                        <span>180 m²</span>
+                        <span>5 pièces</span>
+                    </div>
+
+                    <div class="price">75 000 000 FCFA</div>
+
+                    <a href="#contact" class="btn btn-primary">
+                        Voir détails
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+<section class="section stats">
+
+    <div class="container stats-grid">
+
+        <div class="stat">
+            <h3>150+</h3>
+
+              <p>Biens vendus</p>
+        </div>
+
+        <div class="stat">
+            <h3>300+</h3>
+              <p>Clients accompagnés</p>
+
+        </div>
+
+        <div class="stat">
+            <h3>10</h3>
+                <p>Années d'expérience</p>
+        </div>
+
+        <div class="stat">
+            <h3>25</h3>
+            <p>Quartiers couverts</p>
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="section" id="services">
+
+    <div class="container">
+        <div class="section-title">
+            <h2>Nos Services</h2>
+
+            <p>
+                Des solutions immobilières complètes
+                adaptées à vos besoins.
+            </p>
+
+        </div>
+
+        <div class="services-grid">
+
+            <div class="service-card">
+                <div class="service-icon">🏠</div>
+                <h3>Location immobilière</h3>
+                <p>
+                    Gestion complète des locations et accompagnement locatif.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">💼</div>
+                <h3>Vente de biens</h3>
+                <p>
+                    Accompagnement professionnel pour vendre rapidement.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">🔑</div>
+                <h3>Achat accompagné</h3>
+                <p>
+                    Recherche et assistance pour trouver votre bien idéal.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">📊</div>
+                <h3>Gestion immobilière</h3>
+                <p>
+                    Administration complète de vos biens immobiliers.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">📍</div>
+                <h3>Estimation de biens</h3>
+                <p>
+                    Évaluation professionnelle selon le marché local.
+                </p>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">📈</div>
+                <h3>Conseil immobilier</h3>
+                <p>
+                    Conseils d’investissement et expertise immobilière.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<section class="section" id="about">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>À propos de DAKAR IMMO</h2>
+
+            <p>
+                Une agence immobilière professionnelle au service
+                de vos projets à Dakar.
+            </p>
+
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-box">
+                <h3>Notre Histoire</h3>
+                <p>
+                    Depuis plus de 10 ans, DAKAR IMMO accompagne
+                    les particuliers et investisseurs dans leurs projets
+                    immobiliers avec professionnalisme.
+                </p>
+            </div>
+
+            <div class="about-box">
+                <h3>Mission & Vision</h3>
+                <p>
+                    Offrir un accompagnement transparent,
+                    moderne et humain dans toutes les transactions immobilières.
+                </p>
+            </div>
+
+            <div class="about-box">
+                <h3>Nos Valeurs</h3>
+                <p>
+                    Professionnalisme, confiance, excellence client,
+                    transparence et engagement.
+                </p>
+            </div>
+
+            <div class="about-box">
+                <h3>Pourquoi nous choisir ?</h3>
+                <p>
+                    Une expertise locale forte, un réseau solide
+                    et un accompagnement personnalisé pour chaque client.
+                </p>
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<section class="section" id="contact">
+
+    <div class="container">
+
+        <div class="section-title">
+
+            <h2>Contactez-nous</h2>
+
+            <p>
+                Parlons ensemble de votre projet immobilier.
+            </p>
+
+        </div>
+
+        <div class="contact-grid">
+
+            
+
+            <form class="contact-form">
+
+                <div class="form-group">
+                    <input type="text" placeholder="Nom complet" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="email" placeholder="Adresse e-mail" required>
+                </div>
+
+                <div class="form-group">
+                    <input type="tel" placeholder="Numéro de téléphone" required>
+                </div>
+
+                <div class="form-group">
+                    <select>
+                        <option>Achat</option>
+                        <option>Location</option>
+                        <option>Vente</option>
+                        <option>Autre</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <input type="text" placeholder="Budget">
+                </div>
+
+                <div class="form-group">
+                    <input type="text" placeholder="Localisation souhaitée">
+                </div>
+
+                <div class="form-group">
+                    <textarea rows="6" placeholder="Message"></textarea>
+                </div>
+
+                <button class="btn btn-primary">
+                    Envoyer le message
+                </button>
+
+            </form>
+
+
+            <div class="contact-info">
+
+                <h3>Informations</h3>
+
+                <p>
+                    📍 Dakar, Sénégal
+                </p>
+
+                <p>
+                    📞 +221 77 123 45 67
+                </p>
+
+                <p>
+                    ✉️ contact@dakarimmo.sn
+                </p>
+
+                <p>
+                    🕒 Lun - Sam : 08h00 - 18h00
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<footer class="footer">
+
+    <div class="container footer-grid">
+
+        <div>
+
+            <h3>DAKAR IMMO</h3>
+
+            <p>
+                Votre agence immobilière de confiance
+                à Dakar et partout au Sénégal.
+            </p>
+
+        </div>
+
+        <div>
+
+            <h4>Liens rapides</h4>
+
+            <ul>
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#biens">Biens</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#about">À propos</a></li>
+            </ul>
+
+        </div>
+
+        <div>
+
+            <h4>Réseaux sociaux</h4>
+
+            <p>Facebook</p>
+            <p>Instagram</p>
+            <p>LinkedIn</p>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        ©️ 2026 DAKAR IMMO — Tous droits réservés.
+    </div>
+
+</footer>
+
+</body>
+</html>
